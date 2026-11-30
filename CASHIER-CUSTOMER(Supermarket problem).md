@@ -1,4 +1,4 @@
-***  Apply Discount Every n Orders (SCENARIO BASED CROSS QNA DURING INTERVIEW *********
+******  Apply Discount Every n Orders (SCENARIO BASED CROSS QNA DURING INTERVIEW *********
 
 There is a supermarket that is frequented by many customers. The products sold at the supermarket are represented as two parallel integer arrays products and prices, where the ith product has an ID of products[i] and a price of prices[i].
 
@@ -56,9 +56,9 @@ Answers within 10-5 of the actual value will be accepted.
 
 
 
-# LeetCode 1357 - Apply Discount Every n Orders  *************************
+# LeetCode 1357 - Apply Discount Every n Orders  
 
-*************** Problem Summary
+*** Problem Summary ****
 
 A supermarket sells products where:
 
